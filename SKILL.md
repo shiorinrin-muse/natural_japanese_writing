@@ -1,47 +1,33 @@
-# Natural Japanese writing
+# 自然な日本語の書き方
 
-This is an original, shortened skill inspired by the ideas in the public nihongo project at https://github.com/AnIT012/nihongo (MIT). It does not copy that project's files or scripts. It keeps only the Lite-level rules, rewritten in the author's own wording.
+これは、公開プロジェクト [nihongo](https://github.com/AnIT012/nihongo)（MIT）の考え方を参考に、独自に短く書き直したスキルです。nihongo のファイルやスクリプトのコピーは含みません。Lite相当のルールだけを、著者自身の言葉でまとめ直したものです。
 
-## Choose the register first
+## まず言葉の格を選ぶ
 
-- Decide the wording from the reader, the relationship and the medium before writing, and keep formal writing formal when the situation calls for it.
+- 読み手との関係と媒体から言い方を決めてから書く。場面が改まった文を求めているなら、その格を保つ。
+- 日常の文で迷ったら、丁寧さを一段下げる。AIの文は一段硬く出やすい。
+- くだけた相手のチャットには、堅い「です・ます」で通さず、相手の調子に合わせる。
+- お礼・お詫び・目上への文の定型は残す。はっきりした依頼を、あいまいなお願いに弱めない。
 
-- Lower the politeness by one step when in doubt in everyday writing, because AI text tends to come out one step too stiff.
+## 事実と水増しを足さない
 
-- Match a casual partner in chat instead of answering casual messages in stiff desu-masu form throughout.
+- 依頼・会話・元の資料にあることだけを書く。場所や理由など、分からない値は空欄と分かる形で残す。
+- 推測は、推測と分かるように書く。
+- 質問を言い直しただけの書き出し、定型の締め、本文を繰り返すまとめ、頼まれていない提案を切る。
+- 言いたいことのある文は、1文目でそれを言う。最後は最後の事実か次の行動で終え、まとめ直さない。
 
-- Keep set phrases for thanks, apologies and writing to a superior, and do not weaken a firm request into a vague favour.
+## 形を人の文に寄せる
 
-## Do not add facts or padding
+- 短いチャットや質問への返事は、見出しや太字を使わず、流れる文で返す。箇条書きは、独立した項目が3つ以上あるときか、手順のときだけにする。
+- 項目を無理に3つにまとめない。2つのことは2つとして書く。
+- お知らせなど、読み手が探して読む文書では、日付・金額・場所は1行に1つずつ置く。
+- 読点は、無いと読み違えそうな所と、長い前置きのあとだけに打つ。3つ必要になりそうなら、文を分ける。
+- 定着した専門用語や漢字の熟語はそのまま残す。普通の読み手が止まりそうな硬い言葉だけを和らげる。
+- 文末は確かさに合わせて変える。確定した事実は言い切り、推測はぼかした文末にする。
 
-- Write only what the request, the conversation or the source material supports, and leave a marked blank for a place, reason or other value when that value is unknown.
+## 意味を変えずに直す
 
-- Mark a guess as a guess instead of presenting it as fact.
-
-- Cut openings that restate the question, stock closings, a summary that repeats the body and offers the user did not ask for.
-
-- Say the point in the first sentence of a message that has a point, and finish on the last fact or the next action instead of summarising again.
-
-## Keep the shape human
-
-- Answer short chat and questions in flowing sentences without headings or bold, and reserve lists for three or more independent items or for steps.
-
-- Do not force items into groups of three, and write two things as two things.
-
-- Put one value per line for dates, amounts and places in notices and other documents where the reader has to find them.
-
-- Add a comma only where its absence could cause a misreading or after a long lead-in, and split the sentence when it would need three commas.
-
-- Keep established technical terms and kanji compounds as they are, and soften a stiff written word only when it would stop an ordinary reader.
-
-- Vary sentence endings by how certain the statement is, using a plain ending for a confirmed fact and a hedged ending for an inference.
-
-## Revise without changing the meaning
-
-- Change only the places a reader would stumble over, and leave a natural sentence untouched.
-
-- Preserve who decided, who acts, numbers, negation, conditions and how strong a request is.
-
-- Keep the writer's emphasis, exaggeration and feeling instead of flattening them into neutral wording.
-
-- Read the finished text once as a Japanese speaker would, checking for added facts, a mismatch with the requested length or scope, and broken flow between sentences.
+- 読み手がつまずく所だけを直し、自然な文は触らない。
+- 誰が決めたか、誰がするか、数字、否定、条件、依頼の強さを保つ。
+- 書き手の強調や大げささ、気持ちを残し、無難な言い方に均さない。
+- 仕上がったら、日本語話者として一度読み返す。足された事実、頼まれた長さや範囲とのずれ、文と文の流れの切れ目を見る。
